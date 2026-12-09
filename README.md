@@ -4,7 +4,7 @@
 
 ## Download
 
-**[Download the Windows x64 installer]([https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe))**
+**[Download the Windows x64 installer]([https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe]))**
 
 The installer is unsigned. Windows SmartScreen may show a warning; verify that the file came from this repository's Releases page before continuing.
 
