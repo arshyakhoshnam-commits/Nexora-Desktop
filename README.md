@@ -4,7 +4,7 @@
 
 ## Download
 
-**[Download the Windows x64 installer](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe))**
+**[Download the Windows x64 installer](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe)**
 
 The installer is unsigned. Windows SmartScreen may show a warning; verify that the file came from this repository's Releases page before continuing.
 
@@ -54,7 +54,7 @@ To uninstall, remove the **Nexora Safe Edition** Start Menu shortcut and the `Ne
 
 ## دریافت
 
-**[دریافت نصب‌کننده ویندوز x64](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/latest/download/Nexora-Safe-Setup-1.0.0-x64.exe)**
+**[دریافت نصب‌کننده ویندوز x64](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe)**
 
 نصب‌کننده امضا نشده است و ممکن است SmartScreen ویندوز هشدار بدهد. پیش از اجرا، مطمئن شوید فایل را از بخش Releases همین مخزن دریافت کرده‌اید.
 
