@@ -1,92 +1,118 @@
-# Nexora Desktop — Safe Edition
+# NEXORA Desktop 4.9
 
-**A small, local-only Windows desktop companion.** This is a new, deliberately limited build; it is **not** the original NEXORA 4.9 installer.
+**A powerful, modern Windows desktop toolkit for network diagnostics, website inspection, IP intelligence, and system monitoring.**
+
+NEXORA Desktop 4.9 brings multiple network and diagnostic tools together in one bilingual desktop application, featuring a modern dark interface and practical utilities for everyday technical use.
 
 ## Download
 
-**[Download the Windows x64 installer](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe)**
+**[Download NEXORA Desktop 4.9 — Windows x64](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe)**
 
-The installer is unsigned. Windows SmartScreen may show a warning; verify that the file came from this repository's Releases page before continuing.
+The installer is unsigned. Windows SmartScreen may display a warning. Make sure you download the installer from this repository's official Releases page.
 
-## What is included
+## Main Features
 
-- Bilingual Persian/English interface
-- Local language and accent preferences
-- Offline quick-start guide
-- Per-user installation; no administrator access requested
-
-This edition does not include network or host scanning, port scanning, IP/DNS lookups, security scanning, admin panels, external-service calls, or the original scanner binaries. Preferences stay in the current Windows user profile.
-
-The installer targets Windows x64 and was smoke-tested on Windows 11; other Windows versions have not been verified.
+- **IP Location:** Look up IP addresses, approximate geolocation, registration information, and reverse DNS.
+- **Website Inspector:** Inspect DNS records, HTTP responses, TLS certificates, security headers, and domain registration information.
+- **DNS Lookup:** Query different DNS record types and view their results and TTL values.
+- **Network Tools:** Check TCP connectivity, connection response times, and network availability.
+- **Live Monitor:** Monitor network activity, data transfer, and system resource usage.
+- **Clean IP Finder:** Evaluate selected CDN IP ranges and organize responsive results by latency.
+- **Port Scanner:** Network port diagnostics with TCP scanning and UDPX support.
+- **Gaming Center:** Gaming-related utilities, system performance information, and ROB RUN profile support.
+- **Profile & Support:** Manage your account profile, upload a profile picture, and submit support requests.
+- **Bilingual Interface:** Switch between Persian and English.
 
 ## Screenshots
 
 | Overview | Appearance |
 | --- | --- |
-| ![Safe Edition overview](screenshots/dashboard.png) | ![Appearance preferences](screenshots/appearance.png) |
+| ![NEXORA Dashboard](screenshots/dashboard.png) | ![Appearance](screenshots/appearance.png) |
 
-| Quick guide | نمای کلی فارسی |
+| Quick Guide | Persian Interface |
 | --- | --- |
-| ![Offline quick guide](screenshots/quick-guide.png) | ![نمای کلی نسخه امن](screenshots/overview-fa.png) |
+| ![Quick Guide](screenshots/quick-guide.png) | ![Persian Overview](screenshots/overview-fa.png) |
 
-## Install and use
+## Installation
 
-1. Download the installer from the link above.
-2. Run it; setup installs under your user profile and adds a Start Menu shortcut.
-3. Open **Nexora Safe Edition**. Use **Appearance** to select English or فارسی and an accent color.
-4. Open **Quick guide** for the in-app introduction.
+1. Download the Windows x64 installer.
+2. Run the installer and follow the setup instructions.
+3. Launch NEXORA Desktop from the Start Menu.
+4. Sign in or create an account.
+5. Choose your preferred language and explore the available tools.
 
-To uninstall, remove the **Nexora Safe Edition** Start Menu shortcut and the `Nexora Safe Edition` folder under `%LOCALAPPDATA%\Programs`.
+## Important Notes
 
-## Trust and limitations
-
-- The installer is **unsigned** and can be inspected; it is not tamper-proof and no claim is made that its contents cannot be reverse-engineered.
-- Screenshots show only the Safe Edition's benign screens and use static sample text.
-- This repository publishes documentation, screenshots, third-party notices, and a release installer only. The application source is not published; this repository does not grant an open-source license to it.
-- The original source archive and original 4.9 installer are not distributed here.
-- Qt for Python, Python, and PyInstaller have separate license terms. See [Third-party notices](THIRD_PARTY_NOTICES.md) and the license files in this repository and installer.
+- Gaming DNS is currently marked as under development and is unavailable in this release.
+- IP geolocation results are estimates and may not identify an exact physical location.
+- Website security-header checks provide configuration insights and are not a full penetration test.
+- Some network operations depend on your Windows configuration and internet connection.
+- The installer is unsigned. Verify its origin before running it.
+- Third-party components have separate licensing terms. See [Third-Party Notices](THIRD_PARTY_NOTICES.md).
 
 ---
 
-# نسخه امن Nexora Desktop
-
-**یک برنامه دسکتاپ کوچک و کاملاً محلی برای ویندوز.** این نسخه عمداً محدود و از نو آماده شده و **فایل نصب اصلی NEXORA نسخه ۴.۹ نیست**.
-
-## دریافت
-
-**[دریافت نصب‌کننده ویندوز x64](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe)**
-
-نصب‌کننده امضا نشده است و ممکن است SmartScreen ویندوز هشدار بدهد. پیش از اجرا، مطمئن شوید فایل را از بخش Releases همین مخزن دریافت کرده‌اید.
-
-## امکانات
-
-- رابط فارسی و انگلیسی
-- تنظیم محلی زبان و رنگ
-- راهنمای شروع آفلاین
-- نصب برای کاربر فعلی ویندوز، بدون درخواست دسترسی مدیر
-
-این نسخه قابلیت اسکن شبکه یا میزبان، اسکن پورت، جستجوی IP/DNS، اسکن امنیتی، پنل مدیریت، ارتباط با سرویس بیرونی یا فایل‌های اسکنر نسخه اصلی را ندارد. ترجیحات در پروفایل کاربر فعلی ویندوز ذخیره می‌شوند.
-
-نصب‌کننده برای ویندوز x64 ساخته شده و روی Windows 11 به‌صورت اولیه بررسی شده است؛ نسخه‌های دیگر ویندوز آزمایش نشده‌اند.
-
-## نصب و استفاده
-
-1. نصب‌کننده را از پیوند بالا دریافت کنید.
-2. آن را اجرا کنید؛ برنامه در پوشه کاربر نصب و میان‌بر آن به منوی Start اضافه می‌شود.
-3. **Nexora Safe Edition** را باز کنید و در بخش **Appearance / ظاهر** زبان و رنگ را انتخاب کنید.
-4. برای شروع، صفحه **Quick guide / راهنمای سریع** را ببینید.
-
-برای حذف برنامه، میان‌بر **Nexora Safe Edition** را از منوی Start و پوشه `Nexora Safe Edition` را از `%LOCALAPPDATA%\Programs` حذف کنید.
-
-## اعتماد و محدودیت‌ها
+**NEXORA Desktop 4.9 — Your Network. Your Tools. One Workspace.**
 
 
-##اشتباه نکنید ورژن اصلی رو اپلود کردم نه ورژن امن پس نهایت استفاده رو ببرید
 
-##Don't get me wrong, I uploaded the original version, not the secure version, so make the most of it.
 
-- نصب‌کننده **امضا نشده** و قابل بررسی است؛ در برابر دستکاری مصون نیست و ادعایی مبنی بر غیرقابل‌مهندسی‌معکوس بودن آن مطرح نمی‌شود.
-- تصاویر فقط صفحه‌های بی‌خطر نسخه امن و متن نمونه ثابت را نشان می‌دهند.
-- این مخزن فقط مستندات، تصاویر، اطلاعیه مجوزهای وابستگی‌ها و فایل نصب انتشار را ارائه می‌کند؛ کد منبع برنامه منتشر نشده و مجوز متن‌باز به آن داده نمی‌شود.
-- آرشیو منبع و نصب‌کننده اصلی نسخه ۴.۹ در این مخزن منتشر نشده‌اند.
-- Qt for Python، Python و PyInstaller مجوزهای جداگانه دارند. [اطلاعیه وابستگی‌ها](THIRD_PARTY_NOTICES.md) و فایل‌های مجوز همراه مخزن و نصب‌کننده را ببینید.
+# نرم‌افزار NEXORA Desktop 4.9
+
+**مجموعه‌ای قدرتمند و مدرن برای بررسی شبکه، تحلیل وب‌سایت، اطلاعات IP و نظارت بر سیستم در ویندوز.**
+
+NEXORA Desktop 4.9 مجموعه‌ای از ابزارهای کاربردی شبکه و عیب‌یابی را در یک نرم‌افزار دسکتاپ با رابط کاربری مدرن و پشتیبانی از زبان فارسی و انگلیسی ارائه می‌دهد.
+
+## دانلود
+
+**[دانلود NEXORA Desktop 4.9 — نسخه Windows x64](https://github.com/arshyakhoshnam-commits/Nexora-Desktop/releases/download/v1.0.0/NEXORA-Setup-4.9.0-x64.exe)**
+
+نصب‌کننده برنامه فاقد امضای دیجیتال است و ممکن است Windows SmartScreen هنگام اجرا هشدار نمایش دهد. پیش از نصب، از دریافت فایل از بخش رسمی Releases همین مخزن اطمینان حاصل کنید.
+
+## امکانات اصلی
+
+- **موقعیت‌یابی IP:** بررسی آدرس‌های IP، موقعیت جغرافیایی تقریبی، اطلاعات ثبت و DNS معکوس.
+- **بررسی وب‌سایت:** تحلیل رکوردهای DNS، پاسخ HTTP، گواهی TLS، هدرهای امنیتی و اطلاعات ثبت دامنه.
+- **جستجوی DNS:** بررسی انواع رکوردهای DNS و مشاهده نتایج به همراه TTL.
+- **ابزارهای شبکه:** بررسی اتصال TCP، زمان پاسخ اتصال و وضعیت دسترسی شبکه.
+- **مانیتور زنده:** مشاهده فعالیت شبکه، میزان انتقال داده و مصرف منابع سیستم.
+- **یابنده Clean IP:** بررسی محدوده‌های IP مربوط به CDN و مرتب‌سازی نتایج پاسخ‌گو بر اساس تأخیر.
+- **اسکنر پورت:** ابزار بررسی پورت‌های شبکه با پشتیبانی از TCP و UDPX.
+- **مرکز گیمینگ:** ابزارهای مرتبط با بازی، نمایش اطلاعات عملکرد سیستم و پشتیبانی از پروفایل ROB RUN.
+- **پروفایل و پشتیبانی:** مدیریت پروفایل حساب کاربری، انتخاب تصویر پروفایل و ارسال درخواست پشتیبانی.
+- **رابط دوزبانه:** امکان تغییر زبان برنامه بین فارسی و انگلیسی.
+
+## تصاویر برنامه
+
+| نمای کلی | تنظیمات ظاهری |
+| --- | --- |
+| ![داشبورد NEXORA](screenshots/dashboard.png) | ![تنظیمات ظاهری](screenshots/appearance.png) |
+
+| راهنمای سریع | رابط فارسی |
+| --- | --- |
+| ![راهنمای سریع](screenshots/quick-guide.png) | ![نمای فارسی](screenshots/overview-fa.png) |
+
+## راهنمای نصب
+
+۱. فایل نصب ویندوز x64 را دانلود کنید.
+
+۲. نصب‌کننده را اجرا کرده و مراحل نصب را دنبال کنید.
+
+۳. برنامه NEXORA Desktop را از منوی Start اجرا کنید.
+
+۴. وارد حساب خود شوید یا یک حساب جدید بسازید.
+
+۵. زبان موردنظر خود را انتخاب کرده و از ابزارهای برنامه استفاده کنید.
+
+## نکات مهم
+
+- قابلیت Gaming DNS در حال حاضر با وضعیت «در حال توسعه» غیرفعال است.
+- اطلاعات موقعیت جغرافیایی IP تقریبی هستند و لزوماً مکان دقیق را نشان نمی‌دهند.
+- بررسی هدرهای امنیتی وب‌سایت، اطلاعاتی درباره تنظیمات امنیتی ارائه می‌دهد و جایگزین تست نفوذ کامل نیست.
+- عملکرد برخی ابزارهای شبکه به تنظیمات ویندوز و اتصال اینترنت بستگی دارد.
+- نصب‌کننده فاقد امضای دیجیتال است؛ پیش از اجرا، منبع دریافت آن را بررسی کنید.
+- وابستگی‌های شخص ثالث دارای شرایط مجوز جداگانه هستند. برای اطلاعات بیشتر فایل [اطلاعیه وابستگی‌ها](THIRD_PARTY_NOTICES.md) را مطالعه کنید.
+
+---
+
+**NEXORA Desktop 4.9 — شبکه شما، ابزارهای شما، همه در یک محیط.**
